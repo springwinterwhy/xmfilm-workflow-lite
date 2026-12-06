@@ -1,5 +1,7 @@
 # XMfilm 视频制作工作流 · 开源精简版
 
+本工作流已并入 XMfilm 主仓库。后续更新和问题反馈请前往主仓库。[XMfilm 适配版简易工作流](https://github.com/springwinterwhy/XMfilm/tree/main/workflows/xmfilm-workflow-lite) · [下载工作流](https://github.com/springwinterwhy/XMfilm/releases/tag/workflow-lite-v0.8.2)
+
 此版基于小满的 video-workflow-kit v0.8.2。适用于 Windows x64，工作流使用 Python 3.9 或更新版本。时间线剪辑和 MP4 导出使用 XMfilm。首次使用编辑器时请让它准备好所需组件。[下载 XMfilm](https://github.com/springwinterwhy/XMfilm/releases/latest)
 
 1. 解压整个目录，打开 [选择视频风格](选择视频风格.html)。从 8 种风格、5 种动效和 3 套动画各选一项。预览会立即更新，点击「保存方案」下载 `video-style-choice.json`。
